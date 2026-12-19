@@ -21,6 +21,7 @@ class QRCodeRestController(private val qRCodeImageGenerator: QRCodeImageGenerato
 
     @GetMapping(path = ["/api/qrcode"])
     fun getImage(
+        @RequestParam("contents") contents: String,
         @RequestParam("size") size: Int,
         @RequestParam("type") type: String
     ): ResponseEntity<*> {
@@ -28,6 +29,7 @@ class QRCodeRestController(private val qRCodeImageGenerator: QRCodeImageGenerato
         val imageTypes = listOf("png", "jpeg", "gif")
         var error: String? = null
         when {
+            contents.trim().isEmpty() -> error = "Contents cannot be null or blank"
             size !in 150..350 -> error = "Image size must be between 150 and 350 pixels"
             !imageTypes.contains(type) -> error = "Only png, jpeg and gif image types are supported"
         }
@@ -37,7 +39,7 @@ class QRCodeRestController(private val qRCodeImageGenerator: QRCodeImageGenerato
                 .body(ErrorResponse(error))
         }
 
-        val bufferedImage: BufferedImage = qRCodeImageGenerator.createImage(size) // your BufferedImage source
+        val bufferedImage: BufferedImage = qRCodeImageGenerator.createImage(contents, size) // your BufferedImage source
         return ResponseEntity
             .ok()
             .contentType(MediaType.parseMediaType("image/$type"))

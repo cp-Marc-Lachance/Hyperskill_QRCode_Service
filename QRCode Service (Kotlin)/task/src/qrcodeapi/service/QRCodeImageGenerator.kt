@@ -1,17 +1,17 @@
 package qrcodeapi.service
 
 import org.springframework.stereotype.Service
-import java.awt.Color
+import com.google.zxing.BarcodeFormat
+import com.google.zxing.client.j2se.MatrixToImageWriter
+import com.google.zxing.qrcode.QRCodeWriter
 import java.awt.image.BufferedImage
 
 @Service
 class QRCodeImageGenerator {
-    fun createImage(size: Int = 250): BufferedImage {
-        val img = BufferedImage(size, size, BufferedImage.TYPE_INT_RGB)
-        val g2d = img.createGraphics()
-        g2d.setColor(Color.WHITE)
-        g2d.fillRect(0, 0, size, size)
-        g2d.dispose()
-        return img
+    fun createImage(contents: String, size: Int = 250): BufferedImage {
+        val writer = QRCodeWriter()
+        val bitMatrix = writer.encode(contents, BarcodeFormat.QR_CODE, size, size)
+
+        return MatrixToImageWriter.toBufferedImage(bitMatrix)
     }
 }
