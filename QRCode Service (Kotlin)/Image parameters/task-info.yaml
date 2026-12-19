@@ -22,5 +22,8 @@ files:
     visible: true
     learner_created: true
 feedback_link: https://hyperskill.org/projects/414/stages/2422/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 19 Dec 2026 09:29:53 UTC"
 record: -1
