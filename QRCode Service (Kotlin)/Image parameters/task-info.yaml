@@ -13,7 +13,14 @@ files:
     visible: true
     learner_created: false
   - name: test/QRCodeApiTest.java
+    visible: true
     learner_created: false
+  - name: src/qrcodeapi/config/WebConfig.kt
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/service/QRCodeImageGenerator.kt
+    visible: true
+    learner_created: true
 feedback_link: https://hyperskill.org/projects/414/stages/2422/implement#comment
 status: Unchecked
 record: -1

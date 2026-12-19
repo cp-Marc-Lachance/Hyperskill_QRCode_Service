@@ -10,10 +10,14 @@ files:
     visible: true
     learner_created: false
   - name: test/QRCodeApiTest.java
+    visible: true
     learner_created: false
   - name: build.gradle
     visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/414/stages/2420/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 15 Dec 2026 08:30:51 UTC"
 record: -1

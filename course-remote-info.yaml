@@ -3,14 +3,14 @@ hyperskill_project:
   ide_files: https://hyperskill.org/api/projects/414/additional-files/additional_files.json
   is_template_based: false
   use_ide: true
-update_date: "Thu, 01 Jan 1970 00:00:00 UTC"
+update_date: "Sat, 19 Dec 2026 07:27:03 UTC"
 stages:
   - id: 2420
     step: 39853
-    is_completed: false
+    is_completed: true
   - id: 2421
     step: 39854
-    is_completed: false
+    is_completed: true
   - id: 2422
     step: 39855
     is_completed: false
@@ -159,20 +159,18 @@ topics:
     - title: MVC
       theory_id: 17197
   1:
+    - title: Errors in programs
+      theory_id: 11559
     - title: IoC Container
       theory_id: 16851
     - title: Spring beans
       theory_id: 14641
     - title: Spring components
       theory_id: 14652
-    - title: Errors in programs
-      theory_id: 11559
     - title: "Loops: repeat statement"
       theory_id: 4643
     - title: Structural vs referential equality
       theory_id: 11236
-    - title: Work with MutableLists
-      theory_id: 14902
     - title: Functions as objects
       theory_id: 5991
     - title: Lambda expressions
@@ -185,12 +183,8 @@ topics:
       theory_id: 12561
     - title: Introduction to collections
       theory_id: 10390
-    - title: List
-      theory_id: 10730
     - title: For loop and ranges
       theory_id: 4652
-    - title: For loop and lists
-      theory_id: 15022
     - title: Concept of design patterns
       theory_id: 3611
     - title: Dependency injection
@@ -221,6 +215,12 @@ topics:
       theory_id: 16348
     - title: Exception
       theory_id: 7243
+    - title: Work with MutableLists
+      theory_id: 14902
+    - title: List
+      theory_id: 10730
+    - title: For loop and lists
+      theory_id: 15022
     - title: Creational design patterns
       theory_id: 16251
     - title: Factory method and prototype

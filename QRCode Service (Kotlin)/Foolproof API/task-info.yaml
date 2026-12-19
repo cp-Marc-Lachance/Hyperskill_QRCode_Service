@@ -13,6 +13,7 @@ files:
     visible: true
     learner_created: false
   - name: test/QRCodeApiTest.java
+    visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/414/stages/2424/implement#comment
 status: Unchecked
